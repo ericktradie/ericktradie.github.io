@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>TESDA to Australia Ebook | Erick Tradie</title>
-  <meta name="description" content="Ang buong 20-chapter roadmap mula TESDA NC II hanggang trabaho sa Australia, galing sa isang welder na dumaan mismo dito.">
-  <meta property="og:title" content="TESDA to Australia: ang buong 20-chapter ebook">
-  <meta property="og:description" content="Mula TESDA NC II hanggang trabaho sa Australia. Launch price hanggang Dec 21, 2026.">
-  <meta property="og:image" content="https://ericktradie.github.io/assets/erick.jpg">
+  <title>Worth It, Lumipad: TESDA to Australia Roadmap | Erick Tradie</title>
+  <meta name="description" content="Ang step-by-step na roadmap mula TESDA hanggang trabaho sa Australia, isinulat ng isang Pinoy welder na dumaan mismo dito. 96 pages, 12 chapters, may buyers community.">
+  <meta property="og:title" content="Worth It, Lumipad: TESDA to Australia Roadmap">
+  <meta property="og:description" content="Mula TESDA hanggang Australia, step by step. Galing sa isang welder na dumaan mismo dito.">
+  <meta property="og:image" content="https://ericktradie.github.io/ebook/img/cover.jpg">
   <meta property="og:url" content="https://ericktradie.github.io/ebook/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,19 +15,8 @@
   <link rel="stylesheet" href="../assets/style.css">
   <style>
     [hidden] { display: none !important; }
-    .bar { position: sticky; top: 0; z-index: 5; background: linear-gradient(90deg, #FF6A13, #FF8A3D); color: #fff; text-align: center; font-weight: 800; font-size: 14px; padding: 10px 16px; box-shadow: 0 6px 24px rgba(255,106,19,.35); }
-    .bar b { font-variant-numeric: tabular-nums; color: var(--lime); }
-
-    /* hero: same layout as the PTE page (text left, glass card right; phone: headline, card, list) */
-    .hero .card { text-align: left; }
-    .price { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin: 2px 0 4px; }
-    .price .now { font-size: 48px; font-weight: 900; line-height: 1; color: var(--lime); text-shadow: 0 0 24px rgba(232,255,58,.25); }
-    .price .was { color: var(--muted); text-decoration: line-through; font-size: 22px; font-weight: 800; }
-    .price-note { color: var(--muted); font-size: 14px; margin: 0 0 18px; }
-    .list-note { background: var(--orange-soft); border: 1px solid rgba(255,106,19,.5); border-radius: 14px; padding: 14px 16px; color: #FFD9C2; font-size: 15px; margin: 0 0 4px; }
-    .list-note a { color: var(--lime); font-weight: 800; }
-    .book.big { flex: 0 0 96px; height: 126px; font-size: 14px; }
-    .book.big span { font-size: 20px; }
+    .skip { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; align-items: center; margin: 28px auto 0; max-width: 820px; padding: 14px 18px; border-radius: 16px; background: rgba(255,255,255,.04); border: 1px solid var(--line); color: #CBD5E1; font-size: 15px; text-align: center; }
+    .skip a { color: var(--lime); font-weight: 800; }
 
     .block { max-width: 820px; margin: 64px auto 0; }
     .eyebrow { display: inline-block; color: var(--lime); font-weight: 800; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 8px; }
@@ -36,39 +25,48 @@
     .block p { color: #CBD5E1; font-size: 17px; margin: 0 0 14px; }
     .block p strong { color: var(--text); }
 
-    .letter { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; box-shadow: 0 20px 60px rgba(0,0,0,.35), 0 0 0 1px rgba(255,106,19,.08); }
-    .pull { margin: 22px 0 !important; padding: 18px 20px; border-radius: 14px; background: linear-gradient(120deg, rgba(255,106,19,.22), rgba(255,106,19,.06)); border-left: 5px solid var(--orange); font-size: 22px !important; font-weight: 900; color: var(--text) !important; line-height: 1.3; }
+    .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+    @media (max-width: 680px) { .stats { grid-template-columns: repeat(2, 1fr); } }
+    .stat { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px 14px; text-align: center; }
+    .stat b { display: block; font-size: clamp(22px, 4vw, 30px); font-weight: 900; color: var(--lime); line-height: 1.1; }
+    .stat span { display: block; color: var(--muted); font-size: 12.5px; font-weight: 700; margin-top: 6px; text-transform: uppercase; letter-spacing: .04em; }
+    .src { color: var(--muted) !important; font-size: 13px !important; margin-top: 12px !important; }
 
-    .parts { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
-    .part { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 22px 20px 18px; overflow: hidden; }
-    .part::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 4px; background: var(--orange); }
-    .part .num { display: inline-grid; place-items: center; width: 38px; height: 38px; border-radius: 12px; background: var(--orange); color: #fff; font-weight: 900; font-size: 18px; box-shadow: 0 8px 20px rgba(255,106,19,.35); margin-bottom: 10px; }
-    .part h3 { margin: 0 0 10px; font-size: 17px; }
-    .part ol { margin: 0; padding-left: 22px; color: #CBD5E1; display: grid; gap: 5px; font-size: 15px; }
-    .part ol li::marker { color: var(--orange); font-weight: 800; }
+    .letter { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; box-shadow: 0 20px 60px rgba(0,0,0,.35), 0 0 0 1px rgba(255,106,19,.08); }
+    .pull { margin: 22px 0 !important; padding: 18px 20px; border-radius: 14px; background: linear-gradient(120deg, rgba(255,106,19,.22), rgba(255,106,19,.06)); border-left: 5px solid var(--orange); font-size: 21px !important; font-weight: 900; color: var(--text) !important; line-height: 1.3; }
+
+    .offer { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-radius: 24px; overflow: hidden; border: 2px solid var(--orange); box-shadow: 0 24px 60px rgba(255,106,19,.25); }
+    @media (max-width: 760px) { .offer { grid-template-columns: 1fr; } }
+    .offer .left { padding: 28px; background: linear-gradient(160deg, rgba(255,106,19,.22), rgba(20,30,52,.85)); }
+    .offer .right { padding: 28px; background: var(--card); }
+    .offer .cover { margin-bottom: 18px; }
+    .book.big { flex: 0 0 104px; height: 138px; font-size: 13px; }
+    .book.big span { font-size: 19px; }
+    .price { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin: 4px 0 2px; }
+    .price .now { font-size: 52px; font-weight: 900; line-height: 1; color: var(--lime); text-shadow: 0 0 24px rgba(232,255,58,.25); }
+    .price .tag { background: var(--lime); color: #0B1220; font-weight: 900; font-size: 12px; letter-spacing: .08em; padding: 4px 10px; border-radius: 999px; }
+    .price-note { color: #FFD9C2; font-size: 14px; margin: 6px 0 18px !important; }
+    .incl { list-style: none; padding: 0; margin: 0 0 20px; display: grid; gap: 10px; }
+    .incl li { display: flex; gap: 12px; align-items: flex-start; color: #E2E8F0; font-size: 16px; }
+    .incl li::before { content: ""; flex: 0 0 22px; height: 22px; margin-top: 1px; border-radius: 7px; background: var(--lime) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230B1220' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / 15px no-repeat; }
+    .guarantee { display: flex; gap: 14px; align-items: flex-start; padding: 16px; border-radius: 14px; background: rgba(232,255,58,.08); border: 1px solid rgba(232,255,58,.3); margin-top: 18px; }
+    .guarantee .seal { flex: 0 0 52px; height: 52px; border-radius: 50%; background: var(--lime); color: #0B1220; display: grid; place-items: center; font-weight: 900; font-size: 13px; line-height: 1; text-align: center; }
+    .guarantee p { margin: 0 !important; font-size: 15px !important; color: #F1F5C8 !important; }
+
+    .chapters { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+    .ch { display: flex; gap: 14px; align-items: flex-start; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px; }
+    .ch .num { flex: 0 0 38px; height: 38px; border-radius: 12px; background: var(--orange); color: #fff; font-weight: 900; display: grid; place-items: center; box-shadow: 0 8px 20px rgba(255,106,19,.3); }
+    .ch b { display: block; font-size: 15.5px; }
+    .ch span { display: block; color: var(--muted); font-size: 14px; margin-top: 2px; }
 
     .fit { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
     @media (max-width: 680px) { .fit { grid-template-columns: 1fr; } }
-    .fit .yes { border-color: rgba(232,255,58,.35); }
+    .part { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 22px 20px 18px; overflow: hidden; }
+    .part::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 4px; background: var(--orange); }
+    .part h3 { margin: 0 0 12px; font-size: 17px; }
     .fit .yes::before { background: var(--lime); }
     .fit .nope::before { background: #64748B; }
     .no li::before { background: #475569 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M7 7l10 10M17 7L7 17'/%3E%3C/svg%3E") center / 13px no-repeat; }
-
-    .tiers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 6px 0 18px; }
-    @media (max-width: 680px) { .tiers { grid-template-columns: 1fr; } }
-    .tier { position: relative; text-align: center; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 22px 14px 18px; opacity: .7; }
-    .tier .amt { display: block; font-size: 34px; font-weight: 900; }
-    .tier .lbl { display: block; font-weight: 800; margin-top: 2px; }
-    .tier .when { display: block; color: var(--muted); font-size: 13px; margin-top: 4px; }
-    .tier.on { opacity: 1; border: 2px solid var(--orange); background: linear-gradient(160deg, rgba(255,106,19,.24), rgba(20,30,52,.8)); box-shadow: 0 14px 40px rgba(255,106,19,.3); }
-    .tier.on .amt { color: var(--lime); }
-    .tier .badge { display: none; position: absolute; top: -12px; left: 50%; transform: translateX(-50%); background: var(--lime); color: #0B1220; font-weight: 900; font-size: 12px; letter-spacing: .08em; padding: 4px 12px; border-radius: 999px; }
-    .tier.on .badge { display: inline-block; }
-    .value { background: rgba(232,255,58,.08); border: 1px solid rgba(232,255,58,.3); border-radius: 14px; padding: 14px 18px; color: #F1F5C8 !important; }
-
-    .tbd { background: rgba(232,255,58,.16); color: var(--lime); padding: 1px 6px; border-radius: 6px; font-weight: 800; }
-    .steps li { color: #CBD5E1; font-size: 16px; }
-    .steps li strong { color: var(--text); }
 
     details { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; margin-bottom: 10px; }
     details[open] { border-color: rgba(255,106,19,.5); }
@@ -81,189 +79,235 @@
     .cta { margin: 64px auto 0; max-width: 820px; text-align: center; border-radius: 24px; padding: 34px 22px; background: radial-gradient(ellipse 80% 120% at 50% 0%, #FF8A3D, #FF6A13 55%, #C94A08); box-shadow: 0 24px 60px rgba(255,106,19,.35); }
     .cta h2 { margin: 0 0 8px; font-size: clamp(24px, 4.4vw, 32px); font-weight: 900; color: #fff; }
     .cta p { margin: 0 0 18px; color: #FFE9DC; font-size: 16px; }
-    .cta .btn { background: #fff; color: #C94A08; max-width: 360px; box-shadow: 0 10px 30px rgba(0,0,0,.25); }
-    .sign { color: var(--text) !important; font-weight: 800; }
+    .cta .row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .cta .btn { background: #fff; color: #C94A08; max-width: 320px; box-shadow: 0 10px 30px rgba(0,0,0,.25); }
+    .cta .btn.ghost { background: transparent; color: #fff; border: 2px solid rgba(255,255,255,.8); box-shadow: none; }
+    /* ---- sales page additions ---- */
+    .sale { display: grid; grid-template-columns: 1.15fr .85fr; gap: 44px; align-items: center; margin-top: 36px; }
+    @media (max-width: 820px) { .sale { grid-template-columns: 1fr; gap: 26px; margin-top: 20px; } .sale .art { order: -1; } }
+    .sale .lead { max-width: 580px; }
+    .buyrow { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin-top: 6px; }
+    .buyrow .btn { width: auto; padding-left: 28px; padding-right: 28px; }
+    .buyrow .alt { color: #CBD5E1; font-weight: 700; font-size: 15px; }
+    .buyrow .alt a { color: var(--lime); }
+    .mini { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 18px; color: var(--muted); font-size: 14px; font-weight: 700; }
+    .mini span::before { content: "✓ "; color: var(--lime); }
+    .art { position: relative; display: flex; justify-content: center; }
+    .art img { width: min(320px, 72vw); height: auto; border-radius: 6px 14px 14px 6px; box-shadow: 14px 16px 0 rgba(255,106,19,.28), 0 30px 70px rgba(0,0,0,.55); transform: rotate(-2deg); }
+    .art .badge { position: absolute; right: max(4%, calc(50% - 200px)); bottom: 8%; background: var(--lime); color: #0B1220; border-radius: 16px; padding: 10px 14px; font-weight: 900; text-align: center; line-height: 1.1; box-shadow: 0 12px 30px rgba(0,0,0,.4); }
+    .art .badge b { display: block; font-size: 26px; }
+    .art .badge small { font-size: 11px; letter-spacing: .06em; }
+    @media (max-width: 820px) { .art img { width: 170px; } .art .badge { right: calc(50% - 150px); bottom: 4%; padding: 7px 10px; } .art .badge b { font-size: 20px; } }
+
+    .pains { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    @media (max-width: 680px) { .pains { grid-template-columns: 1fr; } }
+    .pain { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; color: #E2E8F0; font-size: 16px; }
+    .pain b { color: var(--orange); }
+    .turn { margin-top: 18px !important; font-size: 18px !important; color: var(--text) !important; font-weight: 700; }
+
+    .previews { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    @media (max-width: 760px) { .previews { grid-template-columns: repeat(2, 1fr); } }
+    .previews figure { margin: 0; }
+    .previews img { width: 100%; height: auto; display: block; border-radius: 10px; border: 1px solid var(--line); background: #fff; box-shadow: 0 14px 34px rgba(0,0,0,.4); }
+    .previews figcaption { color: var(--muted); font-size: 13.5px; font-weight: 700; margin-top: 8px; line-height: 1.35; }
+    .previews figcaption b { color: var(--text); display: block; }
+
+    .offer .cover img { width: 104px; height: auto; border-radius: 4px 10px 10px 4px; box-shadow: 6px 8px 0 rgba(255,106,19,.3); }
+    .offer .btn { display: block; text-align: center; }
+
+    .stickybuy { display: none; }
+    @media (max-width: 760px) {
+      .stickybuy { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; gap: 12px; align-items: center; justify-content: space-between; padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); background: rgba(11,18,32,.96); border-top: 1px solid var(--line); backdrop-filter: blur(10px); transform: translateY(110%); transition: transform .25s ease; }
+      .stickybuy.show { transform: none; }
+      .stickybuy .p { font-weight: 900; font-size: 18px; color: var(--lime); line-height: 1.1; }
+      .stickybuy .p small { display: block; color: var(--muted); font-size: 11.5px; font-weight: 700; }
+      .stickybuy .btn { width: auto; padding: 12px 18px; font-size: 15px; margin: 0; }
+      body { padding-bottom: 70px; }
+    }
   </style>
 </head>
 <body>
-  <div class="bar" id="bar" hidden></div>
   <div class="wrap">
     <a class="brand" href="../"><span class="dot"></span> ERICK TRADIE</a>
 
-    <main class="hero">
-      <section class="intro">
-        <span class="kicker">EBOOK · 20 chapters · TESDA to Australia</span>
-        <h1>Mula <span class="accent">TESDA NC II</span> hanggang trabaho sa Australia</h1>
-        <p class="lead">Ang buong roadmap na sana meron ako noong nagsimula ako. Galing sa isang welder na dumaan mismo dito, hindi sa hula.</p>
-      </section>
-      <section class="inside">
-        <h2 class="inside-title">Ano ang makukuha mo?</h2>
-        <ul class="list">
-          <li>Tamang TESDA course, work experience, age at English rules</li>
-          <li>Australian resume, interview at paano maghanap ng employer</li>
-          <li>Skills assessment (TRA, VETASSESS) at visa pathways, simple ang paliwanag</li>
-          <li>Ang timeline strategy at ang unang 3 taon mo sa Australia</li>
-        </ul>
-      </section>
-
-      <section class="card" id="buy" aria-labelledby="buy-title">
-        <div class="cover">
-          <div class="book big">TESDA<br><span>TO AUS</span><br>Full Ebook</div>
-          <div class="meta"><b id="buy-title">TESDA to Australia</b>Buong ebook · 20 chapters</div>
+    <!-- 1. HERO: the offer first -->
+    <main class="sale">
+      <section>
+        <span class="kicker">EBOOK · 96 pages · 12 chapters · Taglish</span>
+        <h1>Mula TESDA hanggang Australia, <span class="accent">step by step.</span></h1>
+        <p class="lead">Ang <b>Worth It, Lumipad</b> ay ang roadmap na sana meron ako noong nagsisimula pa lang ako: aling kurso, ilang taon ng experience, anong dokumento, anong test, aling visa, magkano, at anong buhay ang naghihintay sa'yo pagdating mo. Isinulat ng isang Pinoy welder na dumaan mismo sa lahat ng ito.</p>
+        <div class="buyrow">
+          <a class="btn" href="https://erick-tradie.kit.com/products/worthitlumipad">Kunin ang Ebook · A$24 →</a>
+          <span class="alt">o <a href="../lumipad/">basahin muna ang libreng sample</a></span>
         </div>
-        <div class="price"><span class="now" id="price-now">₱499</span><span class="was" id="price-was">₱799</span></div>
-        <p class="price-note" id="price-note">Launch price hanggang Dec 21, 2026. Simula Dec 22, ₱799 na.</p>
-        <p class="list-note" id="list-note" hidden>Para muna sa email list ang early bird na <b>₱299</b> (Dec 15–16). Para makasali, kunin ang <a href="../tesda/">libreng Chapter 1 →</a> Sa Dec 17, bukas na sa lahat sa ₱499.</p>
-        <a class="btn" href="#bayad" id="buy-btn">Kunin ang Ebook →</a>
-        <p class="note">Ipapadala sa email mo sa loob ng 24 oras pagkatapos magbayad.</p>
+        <div class="mini"><span>Kasama ang buyers community</span><span>7-day money-back guarantee</span><span>Ipapadala agad sa email</span></div>
       </section>
+      <div class="art">
+        <img src="img/cover.jpg" alt="Worth It, Lumipad ebook cover ni Erickson Farral" width="729" height="1163">
+        <div class="badge"><b>A$24</b><small>LAUNCH PRICE</small></div>
+      </div>
     </main>
 
+    <!-- 2. THE PROBLEM -->
+    <section class="block">
+      <span class="eyebrow">Baka ganito ka ngayon</span>
+      <h2>Gusto mong lumipad, pero <span class="accent">hindi mo alam kung saan magsisimula.</span></h2>
+      <div class="pains">
+        <div class="pain"><b>"Anong TESDA course ang kukunin ko?"</b> Hindi lahat ng kurso ay may pathway sa Australia.</div>
+        <div class="pain"><b>"Ilang taon ng experience ang kailangan?"</b> Iba-iba ang naririnig mo sa Facebook groups.</div>
+        <div class="pain"><b>"Magkano ba talaga lahat?"</b> Natatakot kang gumastos sa maling hakbang o sa maling agency.</div>
+        <div class="pain"><b>"Kaya ko ba ang PTE at ang skills assessment?"</b> Parang ang taas ng pader.</div>
+      </div>
+      <p class="turn">Hindi kulang ang sipag mo. Kulang ka lang sa malinaw na mapa. Iyon ang librong ito.</p>
+    </section>
+
+    <!-- 3. THE STORY -->
     <section class="block">
       <div class="letter">
-        <span class="eyebrow">Para sa'yo, kabayan</span>
+        <span class="eyebrow">Ang kwento ko</span>
         <p>Kumusta kabayan! Si Kuya Erick 'to.</p>
-        <p>Kung nagbabalak kang mag-Australia gamit ang TESDA mo, alam ko ang pakiramdam. Ang daming nagsasabi ng iba-iba. Sa isang Facebook group, ganito daw. Sa isang video, iba naman. May agency na humihingi agad ng bayad, at hindi mo alam kung totoo.</p>
-        <p>Ang resulta? <strong>Naguguluhan ka, at natatakot kang magkamali.</strong> Kasi isang maling course, isang bagsak na PTE, o isang maling agency, pera at ilang taon ang nasasayang.</p>
-        <p>Ganyan din ako dati. Welder ako galing Laguna, NC II lang ang hawak ko. Dumaan ako sa TESDA, TRA skills assessment, PTE, 482 visa, hanggang PR. Marami akong pagkakamali na sana naiwasan ko kung may nagsabi lang sa akin.</p>
-        <p class="pull">Hindi kulang ang sipag mo, kabayan. Kulang lang ang mapa.</p>
-        <p>Kaya isinulat ko ang <strong>TESDA to Australia</strong>: 20 chapters, step by step, mula sa pagpili ng tamang TESDA course hanggang sa unang 3 taon mo dito sa Australia.</p>
+        <p>Nagsimula ako sa TESDA noong 2015, sa Laguna, SMAW at GMAW. Ang trainer namin, si Sir Jerome, kami ang huling batch na tinuruan niya bago siya lumipad papuntang Australia. Doon ko unang naisip: <strong>posible pala.</strong></p>
+        <p>Pero hindi agad ako kumilos. Dumating ang utang, ang bagsak na negosyo ng pamilya, at ang takot. Noong 2023, lubog ako sa problema, at doon ko naalala si Sir Jerome. Nag-apply ako kahit takot.</p>
+        <p>40 hanggang 50 kami ang nag-apply. 11 ang na-shortlist. 6 ang na-select, at isa ako roon. Dumaan ako sa TRA skills assessment, PTE, 482 visa, hanggang PR. At noong una, wala akong mapagtanungan.</p>
+        <p class="pull">Kaya isinulat ko ang Worth It, Lumipad: ang gabay na sana meron ako noong nagsisimula pa lang ako.</p>
+        <p>Hindi ito textbook. Kwento ko ito, at gabay mo ito. Sundan mo lang ang steps, isa-isa.</p>
       </div>
     </section>
 
+    <!-- 4. WHAT'S INSIDE -->
     <section class="block">
       <span class="eyebrow">Ang laman</span>
-      <h2>20 chapters, <span class="accent">5 parts</span>, isang malinaw na mapa</h2>
-      <div class="parts">
-        <div class="part"><span class="num">1</span><h3>Ang pundasyon</h3><ol start="1"><li>TESDA courses na may Australia pathway</li><li>Work experience: ano ang bilang, at paano patunayan</li><li>Age: ang totoong rules, at strategy kung 40 pataas ka</li><li>English: PTE, ang 2025 changes, at ang 5-week method ko</li></ol></div>
-        <div class="part"><span class="num">2</span><h3>Paano matanggap sa trabaho</h3><ol start="5"><li>Australian resume, may buong sample para sa welder</li><li>Interview guide: STAR method at 10 karaniwang tanong</li><li>Job platforms, recruiters, at paano iwasan ang scam</li></ol></div>
-        <div class="part"><span class="num">3</span><h3>Assessment at visa</h3><ol start="8"><li>Trade tests at certifications, kasama ang White Card</li><li>Skills assessment: TRA at VETASSESS deep dive</li><li>Visa pathways, ipinaliwanag nang simple</li><li>Medical at character requirements</li><li>Migration agents: kailan kailangan, at paano i-verify</li></ol></div>
-        <div class="part"><span class="num">4</span><h3>Ang strategy</h3><ol start="13"><li>Alternative pathways at ang ladder strategy</li><li>Bago mag-Australia: ang totoong preparation</li><li>Timeline strategy</li></ol></div>
-        <div class="part"><span class="num">5</span><h3>Buhay sa Australia</h3><ol start="16"><li>Ang unang 3 taon mo dito</li><li>PR pathway</li><li>Citizenship journey</li><li>Stay o i-upgrade ang career mo</li><li>Ang Roadmap System: lahat, sa isang plano</li></ol></div>
+      <h2>12 chapters, <span class="accent">isang hakbang kada chapter</span></h2>
+      <div class="chapters">
+        <div class="ch"><span class="num">1</span><div><b>Ang Pundasyon</b><span>Demand, 46 trades, tamang TESDA course</span></div></div>
+        <div class="ch"><span class="num">2</span><div><b>Experience</b><span>Ang ladder mo, at paano patunayan</span></div></div>
+        <div class="ch"><span class="num">3</span><div><b>Edad at English</b><span>PTE, walang bola</span></div></div>
+        <div class="ch"><span class="num">4</span><div><b>Getting Hired</b><span>Resume, interview, trade test, job platforms</span></div></div>
+        <div class="ch"><span class="num">5</span><div><b>Skills Assessment</b><span>TRA, ang pader pagkatapos ma-select</span></div></div>
+        <div class="ch"><span class="num">6</span><div><b>Visa Pathways</b><span>Ang daan ko, mula 482 hanggang PR</span></div></div>
+        <div class="ch"><span class="num">7</span><div><b>Medical at Character</b><span>Ang huling pader bago ang visa</span></div></div>
+        <div class="ch"><span class="num">8</span><div><b>Costs and Money</b><span>Magkano ba talaga, at sino ang magbabayad?</span></div></div>
+        <div class="ch"><span class="num">9</span><div><b>Life in Australia</b><span>Ang unang araw, ang unang taon</span></div></div>
+        <div class="ch"><span class="num">10</span><div><b>Bringing Your Family</b><span>Mula 482 hanggang 186, kasama sila</span></div></div>
+        <div class="ch"><span class="num">11</span><div><b>Work and Career Growth</b><span>Hindi lang welding, araw-araw</span></div></div>
+        <div class="ch"><span class="num">12</span><div><b>Citizenship and the Future</b><span>Ang susunod na hakbang</span></div></div>
       </div>
     </section>
 
+    <!-- 5. REAL PAGES -->
+    <section class="block">
+      <span class="eyebrow">Silipin ang loob</span>
+      <h2>Totoong pages, <span class="accent">totoong numero</span></h2>
+      <div class="previews">
+        <figure><img src="img/p-chapter1.jpg" alt="Page mula sa Chapter 1: Ang Pundasyon" loading="lazy" width="816" height="1056"><figcaption><b>Chapter 1</b>Aling TESDA course ang may pathway</figcaption></figure>
+        <figure><img src="img/p-assessment.jpg" alt="Table ng assessing body bawat trade" loading="lazy" width="816" height="1056"><figcaption><b>Chapter 5</b>Sino ang mag-a-assess sa trade mo</figcaption></figure>
+        <figure><img src="img/p-costs.jpg" alt="Table ng buong gastos" loading="lazy" width="816" height="1056"><figcaption><b>Chapter 8</b>Ang buong table ng gastos</figcaption></figure>
+        <figure><img src="img/p-budget.jpg" alt="Weekly budget sa unang taon sa Australia" loading="lazy" width="816" height="1056"><figcaption><b>Chapter 9</b>Ang unang bahay at weekly budget ko</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- 6. WHY NOW (proof) -->
+    <section class="block">
+      <span class="eyebrow">Bakit ngayon</span>
+      <h2>Hinahanap pa rin ng Australia <span class="accent">ang trade mo</span></h2>
+      <div class="stats">
+        <div class="stat"><b>14 of 19</b><span>Trades rated strong</span></div>
+        <div class="stat"><b>48%</b><span>Trades workers in shortage</span></div>
+        <div class="stat"><b>A$79,423</b><span>Visa salary threshold (CSIT)</span></div>
+        <div class="stat"><b>46</b><span>Trades sa ebook</span></div>
+      </div>
+      <p class="src">Galing sa Jobs and Skills Australia 2026 Occupation Shortage List at sa Core Skills Occupation List ng Home Affairs. Research lang, hindi migration advice. I-verify sa homeaffairs.gov.au.</p>
+    </section>
+
+    <!-- 7. WHO IT'S FOR -->
     <section class="block">
       <span class="eyebrow">Totoo lang</span>
       <h2>Para ba <span class="accent">sa'yo</span> ito?</h2>
       <div class="fit">
-        <div class="part yes"><h3>Para sa'yo kung…</h3><ul class="list"><li>May TESDA NC ka na, o balak mong kumuha</li><li>Skilled worker ka: welder, electrician, carpenter, at iba pa</li><li>Gusto mo ng malinaw na plano bago gumastos</li><li>Busy ka sa trabaho at kailangan mo ng step by step</li></ul></div>
+        <div class="part yes"><h3>Para sa'yo kung…</h3><ul class="list"><li>High school graduate ka at gusto mong mag-TESDA papuntang Australia</li><li>May NC ka na, o nag-iipon ka ng experience</li><li>Gusto mo ng malinaw na plano bago gumastos</li><li>Gusto mo ng community na kasabay mo sa proseso</li></ul></div>
         <div class="part nope"><h3>Hindi para sa'yo kung…</h3><ul class="list no"><li>Naghahanap ka ng shortcut o garantisadong visa</li><li>Gusto mong may gagawa ng lahat para sa'yo</li><li>Kailangan mo ng legal advice para sa sarili mong visa case</li></ul></div>
       </div>
     </section>
 
-    <section class="block">
-      <span class="eyebrow">Presyo</span>
-      <h2>Mas mababa ngayong <span class="accent">launch</span></h2>
-      <p>Ang regular na presyo ng ebook ay <strong>₱799</strong>. Para sa mga unang bibili, mas mababa muna:</p>
-      <div class="tiers">
-        <div class="tier" data-tier="early"><span class="badge">NGAYON</span><span class="amt">₱299</span><span class="lbl">Early bird</span><span class="when">Email list lang · Dec 15–16</span></div>
-        <div class="tier" data-tier="launch"><span class="badge">NGAYON</span><span class="amt">₱499</span><span class="lbl">Launch price</span><span class="when">Para sa lahat · Dec 17–21</span></div>
-        <div class="tier" data-tier="regular"><span class="badge">NGAYON</span><span class="amt">₱799</span><span class="lbl">Regular price</span><span class="when">Simula Dec 22, 2026</span></div>
+    <!-- 8. THE OFFER -->
+    <section class="block" id="buy">
+      <span class="eyebrow">Ang makukuha mo</span>
+      <h2>Worth It, Lumipad: <span class="accent">TESDA to Australia Roadmap</span></h2>
+      <div class="offer">
+        <div class="left">
+          <div class="cover">
+            <img src="img/cover.jpg" alt="" width="729" height="1163">
+            <div class="meta"><b>96 pages · 12 chapters</b>Para sa Filipino skilled workers</div>
+          </div>
+          <div class="price"><span class="now">A$24</span><span class="tag">LAUNCH PRICE</span></div>
+          <p class="price-note">Mga ₱1,000. Australian dollars ang sisingilin, kaya depende ang eksaktong peso amount sa palitan at sa bangko mo. Debit o credit card.</p>
+          <a class="btn" href="https://erick-tradie.kit.com/products/worthitlumipad">Kunin ang Ebook →</a>
+        </div>
+        <div class="right">
+          <ul class="incl">
+            <li>Ang buong 12-chapter roadmap, mula TESDA hanggang citizenship</li>
+            <li>Lahat ng 46 trades at ang TESDA course nila</li>
+            <li>Ang totoong gastos ko: skills assessment, medical, placement, bahay</li>
+            <li><span><b>Exclusive buyers community:</b> guided ka step by step, hindi ka iiwan pagkatapos bumili</span></li>
+          </ul>
+          <div class="guarantee">
+            <div class="seal">7<br>DAYS</div>
+            <p><b>7-day money-back guarantee.</b> Basahin mo muna. Kung hindi ito makatulong sa'yo, ibalik sa loob ng 7 araw.</p>
+          </div>
+        </div>
       </div>
-      <p class="value">Isipin mo lang: mas mura pa ito kaysa sa isang maling TESDA course, o sa isang bagsak na PTE exam. Isang tamang desisyon lang, bawi na.</p>
     </section>
 
-    <section class="block" id="bayad">
-      <span class="eyebrow">3 steps</span>
-      <h2>Paano <span class="accent">bumili</span></h2>
-      <div class="letter">
-        <ol class="steps">
-          <li><span><strong>Magbayad.</strong> GCash: ipadala ang <strong data-price>₱499</strong> sa <span class="tbd">[GCash number at pangalan ni Erick]</span>. O card: <span class="tbd">[card checkout link]</span></span></li>
-          <li><span><strong>Ipadala ang resibo.</strong> I-screenshot at ipadala sa <span class="tbd">[email o Facebook page ni Erick]</span>, kasama ang buong pangalan at email mo.</span></li>
-          <li><span><strong>Basahin na.</strong> Ipapadala ko ang ebook sa email mo sa loob ng 24 oras.</span></li>
-        </ol>
-      </div>
-      <p class="price-note" style="margin-top:14px">May tanong bago bumili? Mag-comment ng <strong style="color:var(--lime)">ROADMAP</strong> sa kahit anong post ko, o i-reply ang email ko. Sasagutin kita.</p>
-    </section>
-
+    <!-- 9. FAQ -->
     <section class="block">
       <span class="eyebrow">FAQ</span>
       <h2>Mga <span class="accent">tanong</span></h2>
-      <details><summary>Visa advice ba ito?</summary><p>Hindi. Experience ko at general information ang laman nito. Para sa sarili mong visa case, kumonsulta sa registered migration agent na naka-register sa MARA, tulad ni James Palmer (MARN 1804486).</p></details>
-      <details><summary>Garantisado ba na makakapunta ako sa Australia?</summary><p>Walang makakapag-garantiya niyan, kahit sino. Ang maibibigay ko ay malinaw na mapa para hindi ka mag-aksaya ng pera at oras. Ikaw pa rin ang maglalakad.</p></details>
-      <details><summary>Paano ko makukuha ang ebook?</summary><p>Pagkatapos mong magbayad at ipadala ang resibo, ipapadala ko ito sa email mo sa loob ng 24 oras. Mababasa mo sa phone o computer.</p></details>
-      <details><summary>Nabasa ko na ang libreng Chapter 1. Ano pa ang bago?</summary><p>Chapter 1 pa lang 'yon sa 20. Nasa natitirang 19 chapters ang resume, interview, skills assessment, visa pathways, at ang buhay mo sa unang 3 taon dito.</p></details>
-      <details><summary>Bakit tataas ang presyo sa Dec 22?</summary><p>Launch price lang ang ₱499 para sa mga unang bibili. Simula Dec 22, ₱799 na talaga ang presyo, at hindi na ito babalik sa launch price.</p></details>
+      <details><summary>May libreng sample ba muna?</summary><p>Meron. 3 pages: ang demand, ang experience ladder, at ang 3 bagay bago mag-apply. <a href="../lumipad/" style="color:var(--lime)">Kunin dito ang libreng sample.</a> Ang full ebook ang buong sagot: 12 chapters, lahat ng 46 trades, ang gastos, ang visa path, at ang buhay pagdating mo.</p></details>
+      <details><summary>Paano ako magbabayad?</summary><p>Sa Kit checkout, gamit ang debit o credit card. A$24 ang presyo, mga ₱1,000. Nasa Australia ako, kaya Australian dollars ang sisingilin, at ang bangko mo ang magko-convert sa peso ayon sa palitan sa araw na iyon. Pagkabayad, ipapadala agad ng Kit ang ebook sa email mo.</p></details>
+      <details><summary>Ano ang buyers community?</summary><p>Isang group para lang sa mga bumili ng ebook. Doon tayo nagtatanungan at nagkakasabay, step by step, para hindi ka iiwan pagkatapos mong bumili.</p></details>
+      <details><summary>Paano kung hindi ito makatulong sa akin?</summary><p>May 7-day money-back guarantee. Basahin mo muna. Kung hindi ito makatulong, ibalik sa loob ng 7 araw.</p></details>
+      <details><summary>Visa advice ba ito?</summary><p>Hindi. Experience ko at research ang laman nito. Para sa sarili mong visa case, kumonsulta sa registered migration agent na naka-register sa MARA.</p></details>
+      <details><summary>Garantisado ba na makakapunta ako sa Australia?</summary><p>Walang makakapag-garantiya niyan, kahit sino. Gabay ang libro para hindi ka maligaw. Nasa effort at actions mo pa rin kung kailan ka makakalipad.</p></details>
     </section>
 
-    <section class="cta" id="final">
+    <!-- 10. FINAL CTA -->
+    <section class="cta">
       <h2>Tara, step by step lang tayo.</h2>
-      <p id="cta-note">Walang shortcut, pero may tamang daan. Launch price ₱499 hanggang Dec 21, 11:59pm (Philippine time).</p>
-      <a class="btn" href="#buy">Kunin ang Ebook →</a>
-    </section>
-
-    <section class="block">
-      <p>Magkita-kita tayo dito sa Australia.</p>
-      <p class="sign">— Kuya Erick</p>
+      <p>Hindi mo kailangang tapusin lahat ngayon. Kailangan mo lang malaman ang susunod mong hakbang.</p>
+      <div class="row">
+        <a class="btn" href="https://erick-tradie.kit.com/products/worthitlumipad">Kunin ang Ebook · A$24 →</a>
+        <a class="btn ghost" href="../lumipad/">Libreng Sample muna</a>
+      </div>
     </section>
 
     <aside class="about" style="max-width:820px;margin-left:auto;margin-right:auto">
       <img src="../assets/erick.jpg" alt="Erick Tradie" width="76" height="76">
-      <p><b>Hi, ako si Erick.</b> Pinoy welder dito sa NSW, Australia. Dumaan ako sa TESDA, TRA skills assessment, PTE at visa, kaya alam ko ang pinagdadaanan mo ngayon.</p>
+      <p><b>Hi, ako si Erick.</b> Erickson Farral, welder dito sa NSW, Australia. Dumaan ako sa TESDA, TRA skills assessment, PTE at visa, kaya alam ko ang pinagdadaanan mo ngayon.</p>
     </aside>
 
     <footer>
-      © Erick Tradie · <a href="../privacy/">Privacy</a><br>
-      Educational lang ang ebook na ito, galing sa sarili kong experience at research. Hindi ito legal o migration advice, at iba-iba ang resulta ng bawat tao.<br>
+      © Erick Tradie · <a href="../privacy/">Privacy</a> · <a href="https://www.ericksonfarral.com">ericksonfarral.com</a><br>
+      Educational lang ang ebook na ito, galing sa sarili kong experience at research. Hindi ito legal o migration advice, at iba-iba ang resulta ng bawat tao. Walang garantiya ng visa o trabaho.<br>
       May referral partnership ako sa Palmer Migration and Education Services at sa English Charlie. Kapag dumaan ka sa link ko, may maliit akong commission, at walang dagdag na bayad sa'yo.
     </footer>
   </div>
 
+  <div class="stickybuy" id="stickybuy">
+    <div class="p">A$24<small>Worth It, Lumipad · mga ₱1,000</small></div>
+    <a class="btn" href="https://erick-tradie.kit.com/products/worthitlumipad">Kunin ang Ebook →</a>
+  </div>
   <script>
-    // Prices change on real dates (Philippine time, UTC+8). Add ?now=2026-12-18 to the URL to preview another day.
+    // Phone buy bar: show after the hero, hide when the offer or final CTA is on screen.
     (function () {
-      var EARLY_START = Date.parse('2026-12-15T00:00:00+08:00');
-      var EARLY_END = Date.parse('2026-12-17T00:00:00+08:00');
-      var LAUNCH_END = Date.parse('2026-12-22T00:00:00+08:00');
-      var params = new URLSearchParams(location.search);
-      var fake = params.get('now');
-      var offset = fake && /^\d{4}-\d{2}-\d{2}$/.test(fake) ? Date.parse(fake + 'T12:00:00+08:00') - Date.now() : 0;
-      var isList = params.has('early');
-      var $ = function (id) { return document.getElementById(id); };
-
-      function left(ms) {
-        var s = Math.max(0, Math.floor(ms / 1000));
-        var d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60), x = s % 60;
-        return (d ? d + 'd ' : '') + String(h).padStart(2, '0') + 'h ' + String(m).padStart(2, '0') + 'm ' + String(x).padStart(2, '0') + 's';
+      var bar = document.getElementById('stickybuy');
+      var hero = document.querySelector('.sale'), offer = document.getElementById('buy'), cta = document.querySelector('.cta');
+      function onScroll() {
+        var past = hero.getBoundingClientRect().bottom < 0;
+        var vh = window.innerHeight;
+        function vis(el) { var r = el.getBoundingClientRect(); return r.top < vh && r.bottom > 0; }
+        bar.classList.toggle('show', past && !vis(offer) && !vis(cta));
       }
-      function setPrice(now, was, note, tier, cta) {
-        $('price-now').textContent = now;
-        $('price-was').textContent = was || '';
-        $('price-was').hidden = !was;
-        $('price-note').textContent = note;
-        $('cta-note').textContent = cta;
-        document.querySelectorAll('[data-price]').forEach(function (el) { el.textContent = now; });
-        document.querySelectorAll('.tier').forEach(function (el) { el.classList.toggle('on', el.getAttribute('data-tier') === tier); });
-      }
-      function tick() {
-        var t = Date.now() + offset, bar = $('bar'), listOnly = false;
-        if (t < EARLY_START) {
-          setPrice('₱299', '₱799', 'Early bird para sa email list simula Dec 15, 2026.', 'early', 'Sumali sa email list para makuha ang ₱299 early bird sa Dec 15.');
-          bar.hidden = false; bar.innerHTML = 'Magbubukas ang early bird sa <b>' + left(EARLY_START - t) + '</b>';
-          listOnly = true;
-        } else if (t < EARLY_END) {
-          if (isList) {
-            setPrice('₱299', '₱799', 'Early bird para sa email list, hanggang Dec 16, 11:59pm.', 'early', 'Early bird ₱299 hanggang Dec 16, 11:59pm (Philippine time).');
-            bar.hidden = false; bar.innerHTML = 'Matatapos ang ₱299 early bird sa <b>' + left(EARLY_END - t) + '</b>';
-          } else {
-            setPrice('₱499', '₱799', 'Magbubukas sa lahat sa Dec 17, 2026.', 'early', 'Bukas sa lahat sa Dec 17 sa ₱499.');
-            bar.hidden = false; bar.innerHTML = 'Bukas sa lahat sa <b>' + left(EARLY_END - t) + '</b>';
-            listOnly = true;
-          }
-        } else if (t < LAUNCH_END) {
-          setPrice('₱499', '₱799', 'Launch price hanggang Dec 21, 11:59pm. Simula Dec 22, ₱799 na.', 'launch', 'Walang shortcut, pero may tamang daan. Launch price ₱499 hanggang Dec 21, 11:59pm (Philippine time).');
-          bar.hidden = false; bar.innerHTML = 'Launch price ₱499 · matatapos sa <b>' + left(LAUNCH_END - t) + '</b>';
-        } else {
-          setPrice('₱799', '', 'Buong ebook, 20 chapters.', 'regular', 'Walang shortcut, pero may tamang daan.');
-          bar.hidden = true;
-        }
-        $('list-note').hidden = !listOnly;
-        $('buy-btn').hidden = listOnly;
-        $('bayad').hidden = listOnly;
-      }
-      tick();
-      setInterval(tick, 1000);
+      window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
     })();
   </script>
 </body>
